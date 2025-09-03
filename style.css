@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    background-color: rgb(228, 169, 177);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    
+}
+
+img{
+    width: 300px;
+    left: 300px;
+    height:  300px;
+    right: 300px;
+    border-radius: 25px;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    color: black;
+    background-color: rgba(255, 0, 0, 0.582);
+    
+
+}
+
+.m2{
+    padding-inline-start: 50%;
+    
+}
+
+.pokemon{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    padding-inline-start: 10%;
+   
+}
+
+.p2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-inline-start: 10%;
+}
+
+.p3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-inline-start: 10%;
+}
+
+a{
+    display: flex;
+    align-items: center;
+    color: black;
+    transition: 2s;
+}
+
+a:hover{
+    color: rgb(132, 0, 255);
+}
